@@ -1,0 +1,2078 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #222;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.72);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo-circle {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-section {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 6vw, 64px);
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.tagline {
+  font-size: clamp(18px, 2.5vw, 26px);
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.features {
+  font-size: 17px;
+  color: #777;
+}
+
+.features span {
+  margin: 0 10px;
+  color: #ff8a00;
+}
+
+/* ================= TRIPS ================= */
+
+.trips-section {
+  width: 100%;
+  background: #fff;
+  padding-bottom: 70px;
+}
+
+/* Destination collage */
+
+.destination-hero {
+  width: 100%;
+  height: 330px;
+  overflow: hidden;
+  position: relative;
+}
+
+.destination-hero img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Brand area */
+
+.trip-brand {
+  position: relative;
+  text-align: center;
+  background: #fff;
+  padding: 0 20px 35px;
+}
+
+/* Logo overlaps the collage */
+
+.trip-logo {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    overflow: hidden;
+
+    margin: 0 auto 5px;
+
+    position: relative;
+    top: -45px;
+
+    z-index: 5;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.trip-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+} {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: -45px auto 20px;
+  position: relative;
+  z-index: 5;
+  background: #fff;
+  border: 6px solid #fff;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.18);
+}
+
+.trip-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.trip-brand h2 {
+  font-size: 34px;
+  font-weight: 400;
+  color: #444;
+  margin-top: -25px;
+  margin-bottom: 14px;
+}
+
+.verified {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  margin-left: 5px;
+  border-radius: 50%;
+  background: #1da1f2;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+.brand-tagline {
+  font-size: 16px;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.brand-features {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.brand-features span {
+  margin: 0 7px;
+}
+
+/* ================= TRIPS HEADING ================= */
+
+.trips-heading {
+  max-width: 1200px;
+  margin: 35px auto 20px;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.trips-heading h2 {
+  font-size: 23px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.trips-heading p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.list-trips-btn {
+  border: none;
+  background: transparent;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.list-trips-btn span {
+  color: #e96b86;
+  margin-right: 5px;
+}
+
+/* ================= TRIP CARDS ================= */
+
+.trip-cards {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.trip-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+  border: 1px solid #eee;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.trip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.trip-card > img {
+  width: 100%;
+  height: 235px;
+  object-fit: cover;
+  display: block;
+}
+
+.trip-card-info {
+  padding: 13px 15px 16px;
+}
+
+.trip-card-info small {
+  font-size: 11px;
+  color: #999;
+}
+
+.trip-card-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 6px 0;
+}
+
+.trip-card-info p {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.trip-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.trip-bottom strong {
+  font-size: 16px;
+  color: #222;
+}
+
+.trip-bottom span {
+  font-size: 12px;
+  background: #52a93d;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  background: #fafafa;
+  text-align: center;
+  padding: 40px 20px;
+  color: #888;
+}
+
+.footer-logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+footer h3 {
+  margin: 12px 0 8px;
+  color: #555;
+}
+
+footer p {
+  font-size: 13px;
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+  .trip-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .destination-hero {
+    height: 280px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .hero {
+    min-height: 85vh;
+  }
+
+  .logo-circle {
+    width: 100px;
+    height: 100px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .destination-hero {
+    height: 210px;
+  }
+
+  .trip-logo {
+    width: 100px;
+    height: 100px;
+    margin-top: -50px;
+  }
+
+  .trip-brand h2 {
+    font-size: 27px;
+  }
+
+  .trips-heading {
+    align-items: flex-start;
+  }
+
+  .trips-heading h2 {
+    font-size: 19px;
+  }
+
+  .trip-cards {
+    grid-template-columns: 1fr;
+    padding: 0 15px;
+  }
+
+  .trip-card > img {
+    height: 250px;
+  }
+
+}
+
+/* ================================
+   BACKPACKING TRIPS
+================================ */
+
+.trip-category {
+    width: 100%;
+    max-width: 1200px;
+    margin: 55px auto 0;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.category-header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+}
+
+.list-trips {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.trip-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.trip-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.trip-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.trip-card > img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.trip-info {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 55px 14px 14px;
+    color: white;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.78),
+        rgba(0, 0, 0, 0)
+    );
+}
+
+.trip-info h3 {
+    margin: 0 0 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.trip-info p {
+    margin: 0 0 7px;
+    font-size: 11px;
+    opacity: 0.9;
+}
+
+.trip-info span {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+/* MOBILE */
+@media (max-width: 800px) {
+
+    .trip-category {
+        padding: 0 15px;
+        margin-top: 40px;
+    }
+
+    .category-header h2 {
+        font-size: 20px;
+    }
+
+    .list-trips {
+        font-size: 12px;
+    }
+
+    .trip-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .trip-card > img {
+        height: 250px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .trip-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .trip-card > img {
+        height: 320px;
+    }
+}
+
+/* ===== SOFT CLOUD FADE AT BOTTOM OF HERO IMAGE ===== */
+
+.destination-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.destination-hero::after {
+    content: "";
+    position: absolute;
+    left: -10%;
+    right: -10%;
+    bottom: -5px;
+    height: 190px;
+    z-index: 2;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 100%,
+            rgba(255,255,255,0.95) 0%,
+            rgba(255,255,255,0.75) 30%,
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 45% 100%,
+            rgba(255,255,255,0.98) 0%,
+            rgba(255,255,255,0.72) 32%,
+            transparent 62%
+        ),
+        radial-gradient(
+            ellipse at 75% 100%,
+            rgba(255,255,255,0.95) 0%,
+            rgba(255,255,255,0.70) 30%,
+            transparent 60%
+        ),
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(255,255,255,0.15) 30%,
+            rgba(255,255,255,0.75) 70%,
+            #fff 100%
+        );
+}
+
+/* =========================================
+   FAST REPLY / WHATSAPP SECTION
+========================================= */
+
+.fast-reply-section {
+    width: 100%;
+    min-height: 175px;
+
+    margin: 40px 0 35px;
+    padding: 30px 45px;
+
+    background: #f8faf7;
+
+    display: flex;
+    align-items: center;
+    justify-content:
+
+    position: relative;
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* Left content */
+
+.fast-reply-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+.fast-reply-content h2 {
+    margin: 0 0 8px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    color: #555;
+}
+
+.fast-reply-content p {
+    margin: 0 0 14px;
+
+    font-size: 11px;
+    line-height: 1.5;
+
+    color: #999;
+}
+
+
+/* WhatsApp button */
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    background: #25d366;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    transition: 0.25s ease;
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.25);
+}
+
+
+/* WhatsApp icon */
+
+.whatsapp-icon {
+    width: 18px;
+    height: 18px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+    color: #25d366;
+
+    border-radius: 50%;
+
+    font-size: 10px;
+}
+
+
+/* Right side traveller illustration */
+
+.fast-reply-image {
+    width: 150px;
+    height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+
+/* Temporary simple traveller graphic */
+
+.travellers-icon {
+    font-size: 32px;
+
+    white-space: nowrap;
+
+    transform: translateY(8px);
+
+    opacity: 0.85;
+
+    letter-spacing: -6px
+
+  }
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .fast-reply-section {
+        min-height: auto;
+
+        padding: 35px 25px;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+    .fast-reply-content h2 {
+        font-size: 19px;
+    }
+
+    .fast-reply-content p {
+        font-size: 12px;
+    }
+
+    .fast-reply-image {
+        width: 100%;
+        height: 100px;
+
+        justify-content: flex-end;
+    }
+
+    .travellers-icon {
+        font-size: 45px;
+    }
+}
+
+/* =========================================
+   DESTINATIONS SECTION
+========================================= */
+
+.destinations-section {
+    width: 100%;
+    padding: 55px 45px 70px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+
+/* Heading */
+
+.destinations-section .section-heading {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.destinations-section .section-heading h2 {
+    margin: 0 0 6px;
+
+    font-size: 24px;
+    font-weight: 600;
+
+    color: #555;
+}
+
+.destinations-section .section-heading p {
+    margin: 0;
+
+    font-size: 13px;
+    color: #aaa;
+}
+
+
+/* Grid */
+
+.destination-grid {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 16px;
+
+    width: 100%;
+}
+
+
+/* Card */
+
+.destination-card {
+    position: relative;
+
+    height: 300px;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: #eee;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+
+    cursor: pointer;
+}
+
+.destination-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 22px rgba(0,0,0,0.14);
+}
+
+
+/* Image */
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* Dark gradient at bottom */
+
+.destination-card::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 48%;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(0,0,0,0.78)
+    );
+
+    pointer-events: none;
+}
+
+
+/* Card information */
+
+.destination-info {
+    position: absolute;
+
+    left: 14px;
+    right: 14px;
+    bottom: 13px;
+
+    z-index: 2;
+
+    color: #fff;
+}
+
+.destination-info h3 {
+    margin: 0 0 5px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    color: #fff;
+}
+
+.destination-info p {
+    margin: 0 0 8px;
+
+    font-size: 10px;
+
+    color: rgba(255,255,255,0.88);
+}
+
+.destination-info span {
+    display: inline-block;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #fff;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .destination-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .destination-card {
+        height: 280px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .destinations-section {
+        padding: 40px 20px 55px;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .destination-card {
+        height: 260px;
+    }
+
+    .destinations-section .section-heading h2 {
+        font-size: 21px;
+    }
+}
+
+/* ===== TESTIMONIALS SECTION ===== */
+
+.testimonials-section {
+    width: 100%;
+    padding: 55px 30px 70px;
+    background: #fff;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* 30,000 Travellers Badge */
+.traveller-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #243b5a;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: .3px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+}
+
+.traveller-badge strong {
+    font-weight: 700;
+}
+
+.testimonial-subtitle {
+    margin: 12px 0 35px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* Reviews row */
+.testimonial-grid {
+    display: flex;
+    gap: 18px;
+    width: max-content;
+    margin: 0 auto;
+}
+
+/* Individual review */
+.testimonial-card {
+    width: 225px;
+    min-height: 355px;
+    padding: 22px 20px;
+    background: #fff;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.review-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f1f1;
+    border: 2px solid #e6b7b7;
+    font-size: 20px;
+    overflow: hidden;
+}
+
+.quote-mark {
+    font-size: 38px;
+    line-height: 1;
+    color: #6076d8;
+    font-weight: 700;
+}
+
+.testimonial-card h3 {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #666;
+    font-weight: 500;
+    margin: 5px 0 15px;
+}
+
+.testimonial-card p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #777;
+    margin-bottom: 28px;
+}
+
+.review-author {
+    font-size: 11px;
+    font-weight: 700;
+    color: #8497bd;
+    letter-spacing: .5px;
+}
+
+.review-date {
+    margin-top: 5px;
+    font-size: 9px;
+    color: #aaa;
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+
+    .testimonials-section {
+        padding: 45px 15px 55px;
+    }
+
+    .testimonial-grid {
+        overflow-x: auto;
+        width: 100%;
+        justify-content: flex-start;
+        padding-bottom: 10px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .testimonial-card {
+        width: 260px;
+        scroll-snap-align: start;
+    }
+}
+
+/* ===== TESTIMONIAL TEXT - SECOND SCREENSHOT STYLE ===== */
+
+.testimonial-card {
+    padding: 24px 20px 20px;
+    text-align: center;
+}
+
+/* Review heading */
+.testimonial-card h3 {
+    font-size: 15px;
+    line-height: 1.45;
+    font-weight: 600;
+    color: #555;
+    margin: 8px 0 18px;
+}
+
+/* Review description */
+.testimonial-card p {
+    font-size: 12px;
+    line-height: 1.65;
+    font-weight: 400;
+    color: #777;
+    margin: 0 0 28px;
+}
+
+/* Customer name */
+.testimonial-card .review-author {
+    font-size: 11px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #8294bd;
+    letter-spacing: .5px;
+    margin-top: auto;
+}
+
+/* Date */
+.testimonial-card .review-date {
+    font-size: 9px;
+    color: #aaa;
+    margin-top: 5px;
+}
+
+/* Avatar + quote */
+.testimonial-card .review-top {
+    margin-bottom: 16px;
+}
+
+.testimonial-card .quote-mark {
+    font-size: 32px;
+    color: #6378d5;
+}
+
+/* Make every card equal height */
+.testimonial-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-card .review-author {
+    margin-top: auto;
+}
+
+/* =========================================
+   MONSOON EDITION
+   ========================================= */
+
+.monsoon-section {
+    width: 100%;
+    padding: 55px 5% 70px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.monsoon-heading {
+    max-width: 1200px;
+    margin: 0 auto 22px;
+}
+
+.monsoon-heading h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #555;
+}
+
+/* Cards container */
+.monsoon-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+/* Individual card */
+.monsoon-card {
+    width: 100%;
+    height: 330px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #f5f5f5;
+    position: relative;
+}
+
+/* Images */
+.monsoon-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .monsoon-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .monsoon-card {
+        height: 280px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .monsoon-section {
+        padding: 40px 16px 55px;
+    }
+
+    .monsoon-heading h2 {
+        font-size: 21px;
+    }
+
+    .monsoon-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .monsoon-card {
+        height: 360px;
+    }
+}
+
+/* =========================================
+   UPCOMING TRIPS SECTION
+   ========================================= */
+
+.upcoming-trips-section {
+    width: 100%;
+    padding: 55px 4% 70px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.upcoming-trips-section .section-heading {
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+.upcoming-trips-section .section-heading h2 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #555;
+}
+
+.upcoming-trips-section .section-heading p {
+    margin: 0;
+    font-size: 13px;
+    color: #999;
+}
+
+/* Cards in one horizontal row */
+.upcoming-trips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    width: 100%;
+}
+
+/* Individual card */
+.upcoming-trip-card {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #f4f4f4;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.upcoming-trip-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 900px) {
+    .upcoming-trips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .upcoming-trips-section {
+        padding: 40px 16px 55px;
+    }
+
+    .upcoming-trips-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .upcoming-trips-section .section-heading h2 {
+        font-size: 20px;
+    }
+  }
+
+  /* =========================================
+   TRAVEL GALLERY
+========================================= */
+
+.travel-gallery-section {
+    width: 100%;
+    padding: 80px 5%;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.gallery-heading {
+    max-width: 1200px;
+    margin: 0 auto 35px;
+}
+
+.gallery-heading h2 {
+    margin: 0 0 8px;
+    font-size: 34px;
+    font-weight: 700;
+    color: #263238;
+}
+
+.gallery-heading p {
+    margin: 0;
+    font-size: 15px;
+    color: #7b858b;
+}
+
+/* Masonry-style gallery */
+
+.travel-gallery {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: 170px;
+
+    gap: 12px;
+
+    grid-auto-flow: dense;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #eee;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+
+    transition:
+        transform 0.6s cubic-bezier(.2,.8,.2,1),
+        filter 0.6s ease;
+}
+
+/* Different sizes */
+
+.gallery-tall {
+    grid-row: span 2;
+}
+
+.gallery-wide {
+    grid-column: span 2;
+}
+
+/* Hover animation */
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+    filter: brightness(0.88);
+}
+
+/* Soft overlay */
+
+.gallery-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to bottom,
+        transparent 55%,
+        rgba(0,0,0,0.22)
+    );
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+.gallery-item:hover::after {
+    opacity: 1;
+}
+
+/* =========================================
+   SCROLL REVEAL ANIMATION
+========================================= */
+
+.gallery-item {
+    opacity: 0;
+    transform: translateY(35px) scale(0.96);
+
+    animation: galleryReveal 0.8s ease forwards;
+}
+
+.gallery-item:nth-child(1)  { animation-delay: .05s; }
+.gallery-item:nth-child(2)  { animation-delay: .10s; }
+.gallery-item:nth-child(3)  { animation-delay: .15s; }
+.gallery-item:nth-child(4)  { animation-delay: .20s; }
+.gallery-item:nth-child(5)  { animation-delay: .25s; }
+.gallery-item:nth-child(6)  { animation-delay: .30s; }
+.gallery-item:nth-child(7)  { animation-delay: .35s; }
+.gallery-item:nth-child(8)  { animation-delay: .40s; }
+.gallery-item:nth-child(9)  { animation-delay: .45s; }
+.gallery-item:nth-child(10) { animation-delay: .50s; }
+.gallery-item:nth-child(11) { animation-delay: .55s; }
+.gallery-item:nth-child(12) { animation-delay: .60s; }
+
+@keyframes galleryReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .travel-gallery {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 150px;
+    }
+
+    .gallery-wide {
+        grid-column: span 2;
+    }
+
+    .gallery-heading h2 {
+        font-size: 28px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .travel-gallery-section {
+        padding: 55px 18px;
+    }
+
+    .gallery-heading {
+        margin-bottom: 25px;
+    }
+
+    .gallery-heading h2 {
+        font-size: 25px;
+    }
+
+    .travel-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 135px;
+        gap: 8px;
+    }
+
+    .gallery-wide {
+        grid-column: span 2;
+    }
+
+    .gallery-tall {
+        grid-row: span 2;
+    }
+
+    .gallery-item {
+        border-radius: 12px;
+    }
+}
+
+/* ==========================================
+   TRAVEL MOMENTS - CONTINUOUS MARQUEE
+========================================== */
+
+.travel-moments {
+    width: 100%;
+    padding: 75px 0 90px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+/* Heading */
+
+.moments-heading {
+    max-width: 1200px;
+    margin: 0 auto 35px;
+    padding: 0 25px;
+}
+
+.moments-heading h2 {
+    margin: 0 0 8px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #263238;
+}
+
+.moments-heading p {
+    margin: 0;
+    color: #7d8589;
+    font-size: 15px;
+}
+
+
+/* Main animation area */
+
+.moments-marquee {
+    width: 100%;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+/* Each moving row */
+
+.marquee-row {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+
+/* Moving track */
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    gap: 12px;
+
+    will-change: transform;
+}
+
+
+/* Images */
+
+.marquee-track img {
+    width: 220px;
+    height: 170px;
+
+    object-fit: cover;
+
+    flex-shrink: 0;
+
+    border-radius: 14px;
+
+    display: block;
+
+    user-select: none;
+    pointer-events: none;
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+
+/* ==========================================
+   DIFFERENT ROW SPEEDS
+========================================== */
+
+/* Row 1 → left */
+
+.row-one .marquee-track {
+    animation: moveLeft 28s linear infinite;
+}
+
+
+/* Row 2 → right */
+
+.row-two .marquee-track {
+    animation: moveRight 32s linear infinite;
+}
+
+
+/* Row 3 → left */
+
+.row-three .marquee-track {
+    animation: moveLeft 25s linear infinite;
+}
+
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes moveLeft {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+
+}
+
+
+@keyframes moveRight {
+
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+
+}
+
+
+/* ==========================================
+   HOVER
+========================================== */
+
+.marquee-track:hover {
+    animation-play-state: paused;
+}
+
+.marquee-track img:hover {
+    transform: scale(1.04);
+    filter: brightness(0.92);
+}
+
+
+/* ==========================================
+   SOFT EDGE EFFECT
+========================================== */
+
+.moments-marquee {
+    position: relative;
+}
+
+.moments-marquee::before,
+.moments-marquee::after {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    width: 70px;
+
+    z-index: 5;
+
+    pointer-events: none;
+}
+
+.moments-marquee::before {
+    left: 0;
+
+    background: linear-gradient(
+        to right,
+        #ffffff,
+        transparent
+    );
+}
+
+.moments-marquee::after {
+    right: 0;
+
+    background: linear-gradient(
+        to left,
+        #ffffff,
+        transparent
+    );
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .marquee-track img {
+        width: 190px;
+        height: 150px;
+    }
+
+    .moments-heading h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .travel-moments {
+        padding: 55px 0 65px;
+    }
+
+    .moments-heading {
+        padding: 0 18px;
+        margin-bottom: 25px;
+    }
+
+    .moments-heading h2 {
+        font-size: 25px;
+    }
+
+    .moments-heading p {
+        font-size: 13px;
+    }
+
+    .moments-marquee {
+        gap: 8px;
+    }
+
+    .marquee-track {
+        gap: 8px;
+    }
+
+    .marquee-track img {
+        width: 150px;
+        height: 120px;
+        border-radius: 11px;
+    }
+
+}
+
+/* =================================
+   MOMENTS ON REPEAT
+================================= */
+
+.moments-repeat {
+    width: 100%;
+    padding: 70px 0 85px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+
+/* Heading */
+
+.moments-title {
+    max-width: 1200px;
+    margin: 0 auto 32px;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.moments-title h2 {
+    margin: 0;
+
+    font-size: 32px;
+    font-weight: 600;
+
+    color: #657176;
+
+    letter-spacing: -0.5px;
+}
+
+
+/* Video container */
+
+.video-scroll {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: flex;
+    gap: 18px;
+
+    overflow-x: auto;
+
+    padding: 0 25px 12px;
+
+    scroll-behavior: smooth;
+
+    scrollbar-width: none;
+}
+
+.video-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Individual video card */
+
+.moment-video {
+    position: relative;
+
+    flex: 0 0 calc(
+        (100% - 36px) / 3
+    );
+
+    height: 430px;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    background: #eeeeee;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+
+/* Video */
+
+.moment-video video {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: inherit;
+
+    background: #eeeeee;
+}
+
+
+/* Small sound icon */
+
+.video-sound {
+    position: absolute;
+
+    right: 12px;
+    bottom: 12px;
+
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(0,0,0,0.55);
+
+    color: white;
+
+    font-size: 14px;
+
+    backdrop-filter: blur(5px);
+
+    pointer-events: none;
+}
+
+
+/* Hover */
+
+.moment-video {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.moment-video:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.12);
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+    .moment-video {
+        flex: 0 0 300px;
+        height: 400px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+    .moments-repeat {
+        padding: 55px 0 65px;
+    }
+
+    .moments-title {
+        padding: 0 18px;
+        margin-bottom: 25px;
+    }
+
+    .moments-title h2 {
+        font-size: 26px;
+    }
+
+    .video-scroll {
+        gap: 12px;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .moment-video {
+        flex: 0 0 245px;
+        height: 350px;
+
+        border-radius: 15px;
+    }
+
+}
+
+/* ===== TRIPS24×7 HOLIDAYS BRAND SECTION ===== */
+
+.brand-footer-section {
+    width: 100%;
+    padding: 100px 6% 70px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.brand-footer-content {
+    position: relative;
+    max-width: 1400px;
+    min-height: 330px;
+    margin: 0 auto;
+}
+
+/* Main heading */
+
+.brand-footer-content h2 {
+    margin: 0;
+    font-size: clamp(42px, 5vw, 72px);
+    line-height: 0.98;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: #59656a;
+}
+
+.brand-footer-content h2 span {
+    color: #e85c7a;
+    font-size: 0.85em;
+    display: inline-block;
+    margin-left: 5px;
+    animation: brandHeart 1.8s ease-in-out infinite;
+}
+
+/* Center branding */
+
+.brand-center {
+    position: absolute;
+    left: 50%;
+    top: 58%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.brand-center p {
+    margin: 0 0 5px;
+    font-size: 15px;
+    color: #8b9699;
+    letter-spacing: 0.5px;
+}
+
+.brand-center span {
+    font-size: 14px;
+    color: #9da7a9;
+}
+
+/* Bottom brand */
+
+.brand-name {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.brand-name strong {
+    font-size: 25px;
+    color: #59656a;
+    letter-spacing: -0.5px;
+}
+
+.brand-name small {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #9aa3a5;
+}
+
+/* Heart animation */
+
+@keyframes brandHeart {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.12);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.08);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .brand-footer-section {
+        padding: 70px 25px 50px;
+    }
+
+    .brand-footer-content {
+        min-height: 360px;
+    }
+
+    .brand-footer-content h2 {
+        font-size: 43px;
+        letter-spacing: -1.5px;
+    }
+
+    .brand-center {
+        position: absolute;
+        left: 50%;
+        top: 55%;
+    }
+
+    .brand-center p {
+        font-size: 12px;
+    }
+
+    .brand-center span {
+        font-size: 11px;
+    }
+
+    .brand-name {
+        right: 0;
+        bottom: 0;
+    }
+
+    .brand-name strong {
+        font-size: 19px;
+    }
+
+    .brand-name small {
+        font-size: 10px;
+    }
+}
